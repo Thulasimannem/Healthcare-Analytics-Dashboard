@@ -1,6 +1,5 @@
 # Healthcare-Analytics-Dashboard
 Healthcare data analysis and interactive dashboard project
-# Healthcare Analytics Dashboard
 
 ## Project Overview
 This project focuses on analyzing healthcare data and presenting meaningful insights through an interactive dashboard.
